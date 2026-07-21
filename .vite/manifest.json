@@ -1,0 +1,77 @@
+{
+  "_framework-DD2ZPLn1.js": {
+    "file": "assets/framework-DD2ZPLn1.js",
+    "name": "framework",
+    "imports": [
+      "_rolldown-runtime-BYbx6iT9.js"
+    ]
+  },
+  "_rolldown-runtime-BYbx6iT9.js": {
+    "file": "assets/rolldown-runtime-BYbx6iT9.js",
+    "name": "rolldown-runtime"
+  },
+  "app/components/BlurText.jsx": {
+    "file": "assets/BlurText-DhKRCG8_.js",
+    "name": "BlurText",
+    "src": "app/components/BlurText.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BYbx6iT9.js",
+      "_framework-DD2ZPLn1.js"
+    ]
+  },
+  "app/components/Silk.jsx": {
+    "file": "assets/Silk-Cu5FABV6.js",
+    "name": "Silk",
+    "src": "app/components/Silk.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BYbx6iT9.js",
+      "_framework-DD2ZPLn1.js"
+    ],
+    "css": [
+      "assets/Silk-D02i8_6s.css"
+    ]
+  },
+  "app/components/StrengthsClipMenu.jsx": {
+    "file": "assets/StrengthsClipMenu-CeWSg-Nv.js",
+    "name": "StrengthsClipMenu",
+    "src": "app/components/StrengthsClipMenu.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BYbx6iT9.js",
+      "_framework-DD2ZPLn1.js"
+    ],
+    "css": [
+      "assets/StrengthsClipMenu-Mo1-Xjit.css"
+    ]
+  },
+  "node_modules/vinext/dist/shims/layout-segment-context.js": {
+    "file": "assets/layout-segment-context-DO02NJkW.js",
+    "name": "layout-segment-context",
+    "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_rolldown-runtime-BYbx6iT9.js",
+      "virtual:vinext-app-browser-entry",
+      "_framework-DD2ZPLn1.js"
+    ]
+  },
+  "virtual:vinext-app-browser-entry": {
+    "file": "assets/index-Cpk8L7Xz.js",
+    "name": "index",
+    "src": "virtual:vinext-app-browser-entry",
+    "isEntry": true,
+    "imports": [
+      "_rolldown-runtime-BYbx6iT9.js",
+      "_framework-DD2ZPLn1.js"
+    ],
+    "dynamicImports": [
+      "node_modules/vinext/dist/shims/layout-segment-context.js",
+      "virtual:vinext-app-browser-entry",
+      "app/components/BlurText.jsx",
+      "app/components/StrengthsClipMenu.jsx",
+      "app/components/Silk.jsx"
+    ]
+  }
+}
